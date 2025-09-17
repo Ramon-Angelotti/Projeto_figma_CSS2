@@ -1,0 +1,179 @@
+* {
+    margin: 0;
+    padding: 0;
+    /*remove a margem e o padding de todos os elementos*/
+    box-sizing: border-box;
+    /*deleta o padding e margin de todos os elementos*/
+    font-family: "Oswald", sans-serif;
+    /*define a fonte de todos os elementos*/
+}
+
+.wrrapper {
+    height: 100vh;
+    width: 100vw;
+}
+
+.section1 {
+    display: inline-block;
+    width: 60%;
+    padding-left: 136px;
+    margin-top: 20%;
+}
+
+.section2 {
+    display: inline-block;
+    background-color: rgba(28, 95, 147, 0.16);
+    /*cor de fundo da seção 2*/
+    height: 100vh;
+    width: 40%;
+    position: absolute;
+
+}
+
+img {
+    position: relative;
+    /*posição da imagem*/
+    top: 25%;
+    /*posição da imagem*/
+    right: 130px;
+    /*posição da imagem*/
+}
+
+h1 {
+    font-family: Oswald;
+    font-weight: 400;
+    font-size: 70px;
+    line-height: 80px;
+    color: #5d5d7d;
+    width: 368px;
+
+}
+
+p {
+    font-family: Oswald;
+    font-weight: 400;
+    font-size: 28px;
+    line-height: 48px;
+    color: #5d5d7d;
+    opacity: 0.6;
+    margin: 15px 0;
+    width: 540px;
+}
+
+button {
+    width: 269px;
+    height: 62px;
+    background: #9499ea;
+    box-shadow: 0px 10px 20px rgba(148, 153, 234, 0.0979959);
+    font-family: Oswald;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 36px;
+    text-align: center;
+    color: #ffffff;
+    border: none;
+    /*remove a borda padrão do botão*/
+    border-radius: 30px;
+    /*bordas arredondadas do botão*/
+    cursor: pointer;
+    /*muda o cursor para uma mãozinha ao passar o mouse no botão*/
+
+}
+
+button:hover {
+    opacity: 0.8;
+    /*efeito ao passar o mouse no botão*/
+}
+
+button:active {
+    opacity: 0.5;
+    /*efeito ao clicar no botão*/
+}
+
+
+header {
+    width: 376px;
+    height: 41.12px;
+
+
+}
+
+a {
+    font-size: 28px;
+    line-height: 41px;
+    color: #5d5d7d;
+    margin-right: 21px;
+    text-decoration: none;
+    /*remove o sublinhado dos links*/
+    cursor: pointer;
+}
+
+a:nth-child(2) {
+    opacity: 0.4;
+    /*deixa o segundo link com opacidade menor*/
+}
+
+a:hover {
+    opacity: 0.4;
+}
+
+a:active {
+    opacity: 0.8;
+}
+
+header {
+    margin: 24px 0 0 57px;
+}
+
+
+
+@media screen and (max-width: 900px) {
+    .section1 {
+        width: 100%;
+        height: 50%;
+        padding: 0px;
+        margin: 0%;
+    }
+
+    .section2 {
+        display: block;
+        height: auto;
+        width: 100%;
+        position: static;
+        padding: 40px;
+
+    }
+
+    img {
+        position: static;
+        max-width: 90%;
+    }
+
+    header {
+        display: none;
+    }
+
+    h1 {
+        font-size: 36px;
+        font-weight: 52px;
+        width: auto;
+        margin: 58px 50px 0 50px;
+        text-align: center;
+    }
+
+    p {
+        margin: 15px 40px;
+        width: auto;
+        text-align: center;
+        font-size: 14px;
+        /*altera o tamanho da fonte*/
+        line-height: 24px;
+        /*altera o tamanho da fonte e o espaçamento entre as linhas*/
+    }
+
+    button {
+        margin: 0 auto;
+        display: block;
+    }
+
+}
